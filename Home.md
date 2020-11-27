@@ -1,4 +1,4 @@
-# The background story for EDSM Scanner idea
+# The background story
 
 The [Elite Dangerous](https://www.elitedangerous.com/) is an amazing game with vast space to explore and a strong community providing websites and tools helping others with exploration, trade, mining, and other aspects of the game.
 
