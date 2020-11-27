@@ -24,7 +24,7 @@ I wondered then how many of such systems could be near the bubble, and how to ge
 
 # EDSM API
 
-Knowing the edsm.net page shows that information, I looked over the available API to check how it could be retrieved and found `[GET https://www.edsm.net/api-system-v1/bodies](https://www.edsm.net/en/api-system-v1)`.
+Knowing the edsm.net page shows that information, I looked over the available API to check how it could be retrieved and found [GET https://www.edsm.net/api-system-v1/bodies](https://www.edsm.net/en/api-system-v1).
 
 Let's take a look at the outcome of: `https://www.edsm.net/api-system-v1/bodies?systemName=Prua%20Dryoae%20HZ-S%20b9-4`
 
@@ -72,11 +72,11 @@ Let's take a look at the outcome of: `https://www.edsm.net/api-system-v1/bodies?
 }
 ```
 
-Based on that response, I see the `bodyCount` tells how many bodies are in the system, but then `bodies` lists all discovered ones - only 1 in this case.
+Based on that response, I see the `bodyCount` (10) tells how many bodies are in the system, but then `bodies` lists all discovered ones - only 1 in this case.
 
 At this point I knew what I need to look for!
 
-Moving on, I found `[GET https://www.edsm.net/api-v1/sphere-systems](https://www.edsm.net/en/api-v1)` allowing to list all the neighbouring systems in the range up to 100ly to the specified origin system.
+Moving on, I found [GET https://www.edsm.net/api-v1/sphere-systems](https://www.edsm.net/en/api-v1) allowing to list all the neighbouring systems in the range up to 100ly to the specified origin system.
 
 # EdsmScanner.exe
 
