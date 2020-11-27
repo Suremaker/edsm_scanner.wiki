@@ -102,10 +102,12 @@ Having the EdsmScanner implemented, I started wondering that EDSM will only repo
 
 After browsing the forums, I found [this article](https://forums.frontier.co.uk/threads/the-visited-stars-cache.291643/) stating that Frontier has implemented a method to import the visited stars with `ImportStars.txt`. I got excited and updated EdsmScanner to produce that file with fully scanned systems... just to find out that this functionality is broken :(
 
-However, then I found [this article](https://forums.frontier.co.uk/threads/visited-stars-galaxy-map-visitedstarscache-dat-playing-on-multiple-pc.509263/#post-7750676) describing the internals of the `VisitedStarsCache.dat` file.
+However, then I found [another article](https://forums.frontier.co.uk/threads/visited-stars-galaxy-map-visitedstarscache-dat-playing-on-multiple-pc.509263/#post-7750676) describing the internals of the `VisitedStarsCache.dat` file.
 
 I have managed to implement the `VisitedStarCacheMerger.exe` that allows updating players visited star cache file with a fully scanned systems list produced by EdsmScanner.
 
+*Note: As VisitedStarCacheMerger modifies the binary cache files of not fully known format, it may not work properly in some cases. Backup is advised!*
+
 ---
 
-If you find it useful and want to try the tools yourself, please go to [https://github.com/Suremaker/edsm_scanner#usage] and follow the instructions.
+If you find it useful and want to try the tools yourself, please go to [home page](https://github.com/Suremaker/edsm_scanner#usage) and follow the instructions.
