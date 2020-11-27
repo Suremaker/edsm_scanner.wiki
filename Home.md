@@ -82,7 +82,7 @@ Moving on, I found [GET https://www.edsm.net/api-v1/sphere-systems](https://www.
 
 Combining those two API calls, I made the `EdsmScanner.exe` tool that gives me all the not-fully discovered systems.
 
-Calling it for Ida Dhor system, i.e. `> EdsmScanner.exe "Ida Dhor" made it going through 1100 systems in a range of 50ly and finding 2 partially scanned:
+Calling it for Ida Dhor system, i.e. `> EdsmScanner.exe "Ida Dhor"` made it going through 1100 systems in a range of 50ly and finding 2 partially scanned:
 
 ```
 V463 Carinae [40.96ly] (34 bodies) (29 discovered) => https://www.edsm.net/en/system/bodies/id/9135/name/V463+Carinae
