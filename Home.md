@@ -16,7 +16,7 @@ Having recalled these memories, I started wondering how many systems are there w
 
 I went to edsm.net and looked for one of my sample past discoveries, let's say this system: [Prua Dryoae HZ-S b9-4](https://www.edsm.net/en/system/bodies/id/49801917/name/Prua+Dryoae+HZ-S+b9-4)
 
-
+[[images/partially_discovered_sample.PNG]]
 
 The page shows only one star in the system, but also states that I have scanned 1 of **10 bodies** - which means 9 are still to be discovered and scanned.
 
@@ -82,28 +82,29 @@ Moving on, I found `[GET https://www.edsm.net/api-v1/sphere-systems](https://www
 
 Combining those two API calls, I made the `EdsmScanner.exe` tool that gives me all the not-fully discovered systems.
 
-Calling it for Ida Dhor system, i.e. `> EdsmScanner.exe "Ida Dhor" made it going through 1100 systems in range of 50ly and finding 2 partially scanned:
+Calling it for Ida Dhor system, i.e. `> EdsmScanner.exe "Ida Dhor" made it going through 1100 systems in a range of 50ly and finding 2 partially scanned:
 
 ```
 V463 Carinae [40.96ly] (34 bodies) (29 discovered) => https://www.edsm.net/en/system/bodies/id/9135/name/V463+Carinae
 LTT 2952 [45.56ly] (22 bodies) (18 discovered) => https://www.edsm.net/en/system/bodies/id/7096/name/LTT+2952
 ```
 
-Interestingly, there is quite a lot of the systems like that, which are located in or near the bubble.
+[[images/v463 carinae.PNG]]
+[[images/ltt 2952.PNG]]
 
-I have found this tool pretty useful after all and managed to complete the definition of several systems on one day.
+Interestingly, there is quite a lot of systems like that, which are located in or near the bubble.
+
+I have found this tool pretty useful after all and managed to complete the definition of several systems in one day.
 
 # VisitedStarCacheMerger.exe
 
-Having the EdsmScanner implemented, I started wondering that EDSM will only report the systems that has been visited at least once by someone. It would be cool however to see the systems that nobody managed to visit yet.
+Having the EdsmScanner implemented, I started wondering that EDSM will only report the systems that have been visited at least once by someone. It would be cool however to see the systems that nobody managed to visit yet.
 
 After browsing the forums, I found [this article](https://forums.frontier.co.uk/threads/the-visited-stars-cache.291643/) stating that Frontier has implemented a method to import the visited stars with `ImportStars.txt`. I got excited and updated EdsmScanner to produce that file with fully scanned systems... just to find out that this functionality is broken :(
 
 However, then I found [this article](https://forums.frontier.co.uk/threads/visited-stars-galaxy-map-visitedstarscache-dat-playing-on-multiple-pc.509263/#post-7750676) describing the internals of the `VisitedStarsCache.dat` file.
 
-I have managed to implement the `VisitedStarCacheMerger.exe` that allows to update players visited star cache file with fully scanned systems list produced by EdsmScanner.
-
-The results are below:
+I have managed to implement the `VisitedStarCacheMerger.exe` that allows updating players visited star cache file with a fully scanned systems list produced by EdsmScanner.
 
 ---
 
