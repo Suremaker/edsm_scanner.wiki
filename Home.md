@@ -1,3 +1,5 @@
+# The background story for EDSM Scanner idea
+
 The [Elite Dangerous](https://www.elitedangerous.com/) is an amazing game with vast space to explore and a strong community providing websites and tools helping others with exploration, trade, mining, and other aspects of the game.
 
 [Elite Dangerous Star Map](http://edsm.net/) is one of those websites that pilots use to track their exploration progress or find interesting places to visit. It is also used by a set of other tools, that provides the community with a deeper experience in the game.
